@@ -1,0 +1,5 @@
+body{font-family:sans-serif;max-width:800px;margin:auto;padding:20px}
+button{padding:10px;margin:4px}
+.choice{display:block;width:100%;margin:6px 0}
+.correct{background:#c8f7c5;padding:10px}
+.wrong{background:#f7c5c5;padding:10px}
